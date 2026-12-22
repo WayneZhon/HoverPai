@@ -9,6 +9,14 @@ Hover over a window’s title bar, pick a side, then choose a second window to f
 > [!IMPORTANT]
 > This preview uses an ad hoc signature and has not been notarized by Apple. macOS may block it from opening. If that happens, keep your security settings in place and wait for a Developer ID–signed, notarized build. This download does not run on Intel Macs.
 
+## Choose where the quick bar appears
+
+<p><img src="assets/quickbar.png" width="100%" alt="The quick bar offers left half, right half and restore."></p>
+
+By default, pause anywhere on the title bar for about 180 ms. To trigger the bar inside a window, open **分屏偏好 → 快捷浮条** and select **整个窗口**. The standard delay in this mode is 600 ms. Try it inside the dashed area. Hold **Control** to hide the bar temporarily.
+
+<p><img src="assets/preferences.png" width="100%" alt="Quick bar preferences with the whole window selected and a 600 ms delay."></p>
+
 ## Put ChatGPT on the right and Safari on the left
 
 1. Focus ChatGPT and pause anywhere on its title bar. Click **右半屏** to move the window to the right.
@@ -16,6 +24,12 @@ Hover over a window’s title bar, pick a side, then choose a second window to f
 3. Drag the shared edge to adjust the split. Choose **还原** to undo the move, or **存为搭档** to save the pair.
 
 <img src="assets/pair-demo.webp" width="100%" alt="Illustrated walkthrough with sample windows. The pointer opens TileFlow’s quick bar, chooses the right half, then picks a Safari window for the left.">
+
+## Adjust the split or save a layout
+
+If an app needs more room, TileFlow can suggest a different ratio. A saved workspace can also help restore misplaced windows after the Mac wakes up or a display reconnects.
+
+<p><img src="assets/extras.png" width="100%" alt="A 60/40 suggestion, a saved pair and a workspace recovery prompt."></p>
 
 For more than two windows, open **组合** in the menu bar panel. Choose up to five windows, adjust their proportions, and click **应用布局**. The **工作区** tab restores saved arrangements of windows that are already open and identifiable on the current desktop.
 
