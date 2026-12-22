@@ -1,0 +1,18 @@
+# Only these reviewed files belong in the distribution repository.
+*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/GUIDE.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.md
+!/assets/
+!/assets/right-half.png
+!/assets/choose-left.png
+!/assets/tileflow.png
+!/assets/download.png
+!/assets/layouts.png
+!/assets/start.png
+!/assets/license.png
+!/assets/pair-demo.webp
