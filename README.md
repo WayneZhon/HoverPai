@@ -1,26 +1,28 @@
 <p align="center">
-  <img src="assets/tileflow.png" width="100%" alt="TileFlow · 一边查资料，一边问 AI。Safari 和 ChatGPT 各占半屏，浮条提供左半屏、右半屏和还原。">
+  <img src="assets/hoverpai.png" width="100%" alt="HoverPai · 一边查资料，一边问 AI。Safari 和 ChatGPT 各占半屏，浮条提供左半屏、右半屏和还原。">
 </p>
 
 <p align="center">
-  <strong>TileFlow 是一款 macOS 菜单栏分屏工具。</strong><br>
+  <strong>HoverPai 是一款 macOS 菜单栏分屏工具。</strong><br>
   在窗口顶部停一下，选好一侧，再点选搭档窗口。
 </p>
 
 <p align="center">
-  <a href="https://github.com/WayneZhon/TileFlow/releases/download/v1.5.0-preview.1/TileFlow-1.5.dmg"><img src="assets/download.png" width="254" alt="下载 TileFlow 1.5 预览版 DMG"></a>
+  <a href="https://github.com/WayneZhon/HoverPai/releases/download/v1.5.1-preview.1/HoverPai-1.5.1.dmg"><img src="assets/download.png" width="254" alt="下载 HoverPai 1.5.1 预览版 DMG"></a>
 </p>
 
 <p align="center">
   <strong>Apple 芯片 · macOS 14 及以上 · 免费试用 30 天</strong><br>
-  <a href="https://github.com/WayneZhon/TileFlow/releases/tag/v1.5.0-preview.1">版本说明</a> ·
+  <a href="https://github.com/WayneZhon/HoverPai/releases/tag/v1.5.1-preview.1">版本说明</a> ·
   <a href="GUIDE.md">安装指南</a> ·
-  <a href="https://github.com/WayneZhon/TileFlow/issues/new?template=bug_report.md">反馈</a> ·
+  <a href="https://github.com/WayneZhon/HoverPai/issues/new?template=bug_report.md">反馈</a> ·
   <a href="README.en.md">English</a>
 </p>
 
 > [!IMPORTANT]
-> **安装前请留意**　1.5 是首个公开预览版，仅有本地临时签名，尚未通过 Apple 公证。macOS 可能阻止打开。若被拦截，请保留系统安全设置，等待签名并公证的版本。当前安装包不支持 Intel Mac。
+> **安装前请留意**　1.5.1 预览版仅有本地临时签名，尚未通过 Apple 公证。macOS 可能阻止打开。若被拦截，请保留系统安全设置，等待签名并公证的版本。当前安装包不支持 Intel Mac。
+
+**从 TileFlow 升级**　请先退出 TileFlow，再打开 HoverPai。原有许可、试用进度和分屏偏好会沿用。若窗口无法移动，请[检查辅助功能授权](GUIDE.md#access)。
 
 ## 快捷浮条 · 鼠标停一下，选左边或右边
 
@@ -52,7 +54,7 @@
 
 <p><img src="assets/extras.png" width="100%" alt="左右各半放不下时建议 60/40，配对成功可存为搭档，显示器变化后可恢复布局。"></p>
 
-- **建议比例**　如果应用有最小宽度限制，TileFlow 会在有合适方案时建议其他比例，由你确认后调整。
+- **建议比例**　如果应用有最小宽度限制，HoverPai 会在有合适方案时建议其他比例，由你确认后调整。
 - **常用搭档**　配对后点「存为搭档」。同一个笔记窗口可以分别搭配视频和 AI 工具。
 - **恢复布局**　唤醒或重连显示器后，已保存的布局出现明显错位时，可以按提示恢复。
 
@@ -67,12 +69,12 @@
 
 ## 第一次使用
 
-把 TileFlow 拖进「应用程序」并打开。点「开始 30 天试用」，按提示在「系统设置 → 隐私与安全性 → 辅助功能」允许 TileFlow 控制窗口。回到「快速上手」点 **试排两个窗口**，练习窗口会自动分屏、还原并关闭。
+把 HoverPai 拖进「应用程序」并打开。点「开始 30 天试用」，按提示在「系统设置 → 隐私与安全性 → 辅助功能」允许 HoverPai 控制窗口。回到「快速上手」点 **试排两个窗口**，练习窗口会自动分屏、还原并关闭。
 
 <details>
 <summary><strong>已经开启辅助功能，为什么窗口没移动？</strong></summary>
 
-先退出 macOS 原生全屏。若「快速上手」仍显示等待授权，请退出并重新打开 TileFlow。升级后旧授权可能失效，详见[授权排查](GUIDE.md#access)。
+先退出 macOS 原生全屏。若「快速上手」仍显示等待授权，请退出并重新打开 HoverPai。升级后旧授权可能失效，详见[授权排查](GUIDE.md#access)。
 
 </details>
 
@@ -85,6 +87,6 @@
 
 </details>
 
-需要帮助时，先看[图文指南](GUIDE.md)，也可以[提交问题](https://github.com/WayneZhon/TileFlow/issues/new?template=bug_report.md)。请勿公开激活码、订单信息或含有私人内容的截图。
+需要帮助时，先看[图文指南](GUIDE.md)，也可以[提交问题](https://github.com/WayneZhon/HoverPai/issues/new?template=bug_report.md)。请勿公开激活码、订单信息或含有私人内容的截图。
 
 本仓库用于发布安装包、使用指南及收集反馈。请从 **Releases** 下载 `.dmg`，GitHub 自动生成的源码压缩包仅包含本仓库的公开资料。
