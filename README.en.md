@@ -1,54 +1,82 @@
-[简体中文](README.md) · [Release notes & SHA-256](https://github.com/WayneZhon/HoverPai/releases/tag/v1.5.1-preview.1) · [Report a problem](https://github.com/WayneZhon/HoverPai/issues/new)
+<p align="center"><a href="README.md">简体中文</a>　·　<strong>English</strong></p>
 
-# HoverPai for Mac
+<h1 align="center">HoverPai for Mac</h1>
+<p align="center"><strong>Hover over a window. Pick a side. Choose its partner.</strong><br>Put your browser next to ChatGPT and drag one edge to resize both windows.</p>
 
-Hover over a window’s title bar, pick a side, then choose a second window to fill the other half. HoverPai lives in the menu bar. The app interface is currently in Simplified Chinese.
+<p align="center">
+  <a href="https://github.com/WayneZhon/HoverPai/releases/download/v1.5.2-preview.1/HoverPai-1.5.2.dmg"><img width="254" src="assets/download-en.png" alt="Download HoverPai 1.5.2 for Mac"></a>
+  <a href="https://www.hovpai.com/en#features"><img width="254" src="assets/try-en.png" alt="Try the interactive demo in English"></a>
+</p>
+<p align="center">Apple silicon · macOS 14+ · 30-day free trial · Simplified Chinese app interface<br>
+  <a href="GUIDE.en.md">Install or upgrade</a> · <a href="https://github.com/WayneZhon/HoverPai/releases/tag/v1.5.2-preview.1">1.5.2 preview and checksum</a> · <a href="https://www.hovpai.com/en">Website</a> · <a href="https://github.com/WayneZhon/HoverPai/issues/new?template=bug_report.md">Report an issue</a>
+</p>
 
-**[Download HoverPai 1.5.1 Preview for Apple silicon](https://github.com/WayneZhon/HoverPai/releases/download/v1.5.1-preview.1/HoverPai-1.5.1.dmg)** · macOS 14 or later · 30-day trial
+<p align="center">
+ <a href="https://www.hovpai.com/en#demo"><img src="assets/demo-en.gif" width="800" alt="Hover to snap ChatGPT to the right, pick Safari on the left and drag the divider to resize both windows."></a><br>
+ <a href="https://www.hovpai.com/en#demo">Try the divider</a>　·　<a href="https://www.hovpai.com/assets/demo-en.mp4">Watch the 5-second demo with sound</a>　·　<a href="GUIDE.en.md#pair">Step-by-step screenshots</a>
+</p>
 
 > [!IMPORTANT]
-> This preview uses an ad hoc signature and has not been notarized by Apple. macOS may block it from opening. If that happens, keep your security settings in place and wait for a Developer ID–signed, notarized build. This download does not run on Intel Macs.
+> This preview is ad hoc signed and has not been notarized by Apple. If macOS blocks it, keep your security settings in place and wait for a signed, notarized release. Intel Macs are unsupported.
 
-**Upgrading from TileFlow?** Quit TileFlow before opening HoverPai. Your existing license, trial dates and preferences carry over. macOS may ask you to grant Accessibility access again.
+## Try a feature
 
-## Choose where the quick bar appears
+Each link opens a working example in your browser. The demo only moves sample windows. No installation or permissions required.
 
-<p><img src="assets/quickbar.png" width="100%" alt="The quick bar offers left half, right half and restore."></p>
+| Open a demo | What to try |
+| --- | --- |
+| [Single window](https://www.hovpai.com/en#features-single) | Put ChatGPT on the right, in a corner or in the middle third. Choose Restore to undo. |
+| [Window groups](https://www.hovpai.com/en#features-combo) | Arrange two to five windows. Try a 25 / 50 / 25 split, then swap the outside apps. |
+| [Quick Bar](https://www.hovpai.com/en#features-float) | Choose the whole window, hover over the text and pick Right Half. |
+| [Smart pairing](https://www.hovpai.com/en#features-pair) | Put Safari on the left and ChatGPT on the right. Swap sides and adjust the gap. |
+| [Saved pairs](https://www.hovpai.com/en#features-saved) | Switch between saved pairs to restore their order and proportions. |
+| [Workspaces](https://www.hovpai.com/en#layouts) | Switch between reading, coding and a four-window desk. |
 
-By default, pause anywhere on the title bar for about 180 ms. To trigger the bar inside a window, open **分屏偏好 → 快捷浮条** and select **整个窗口**. The standard delay in this mode is 600 ms. Try it inside the dashed area. Hold **Control** to hide the bar temporarily.
+### Open the Quick Bar wherever you work
 
-<p><img src="assets/preferences.png" width="100%" alt="Quick bar preferences with the whole window selected and a 600 ms delay."></p>
+Hover anywhere on the title bar for **0.18 seconds** by default. Prefer to stay in the document? Open **Split Preferences → Quick Bar → Trigger Area** and choose **Whole Window**. The standard delay is **0.6 seconds**. Choose a faster or slower setting, or hold <kbd>Control</kbd> to hide the bar.
 
-## Put ChatGPT on the right and Safari on the left
+<a href="https://www.hovpai.com/en#features-float"><img src="assets/float-en.png" width="100%" alt="Try the Quick Bar demo. Change the trigger area and delay, then hover over the sample document to choose a side."></a>
 
-1. Focus ChatGPT and pause anywhere on its title bar. Click **右半屏** to move the window to the right.
-2. Select a Safari window in **选择左侧窗口**. Press **Esc** to leave the other side alone.
-3. Drag the shared edge to adjust the split. Choose **还原** to undo the move, or **存为搭档** to save the pair.
+<details>
+<summary>See the Mac app’s Quick Bar and preferences</summary>
 
-<img src="assets/pair-demo.webp" width="100%" alt="Illustrated walkthrough with sample windows. The pointer opens HoverPai’s quick bar, chooses the right half, then picks a Safari window for the left.">
+<img src="assets/quickbar.png" width="100%" alt="The Quick Bar in the Mac app.">
+<img src="assets/preferences.png" width="100%" alt="The whole window selected with a 600 ms delay.">
 
-## Adjust the split or save a layout
+</details>
 
-If an app needs more room, HoverPai can suggest a different ratio. A saved workspace can also help restore misplaced windows after the Mac wakes up or a display reconnects.
+### Keep research, writing and AI side by side
 
-<p><img src="assets/extras.png" width="100%" alt="A 60/40 suggestion, a saved pair and a workspace recovery prompt."></p>
+Give the center window half the screen and keep references on both sides. Adjust proportions for two or three windows and reorder up to five. If an app needs more room, HoverPai can suggest a split that fits for you to approve.
 
-For more than two windows, open **组合** in the menu bar panel. Choose up to five windows, adjust their proportions, and click **应用布局**. The **工作区** tab restores saved arrangements of windows that are already open and identifiable on the current desktop.
+<a href="https://www.hovpai.com/en#features-combo"><img src="assets/combo-en.png" width="100%" alt="Open the three-window demo with Safari, ChatGPT and Notes at 25%, 50% and 25%."></a>
 
-<img src="assets/layouts.png" width="100%" alt="The single-window panel in dark mode, a three-window split, and saved workspaces.">
+- **Saved pairs** let you use the same notes window with a browser in one pair and an AI assistant in another.
+- **Workspaces** restore window sizes and positions after you reopen the relevant apps. If a display reconnects or your Mac wakes up, you can restore a layout when HoverPai detects that windows have shifted.
+- **Default positions** remember where supported apps should open new windows.
+- **More controls** include custom shortcuts, edge snapping, temporary pinning and moving windows between displays. [See the illustrated guide](GUIDE.en.md#layouts).
 
-## First launch
+## What’s new in 1.5.2
 
-Open the DMG, drag HoverPai to Applications, then launch it from there. Select **开始 30 天试用** to start the full trial. No account is required and there is no automatic charge.
+**Open at login** is now available during Quick Start. To change it later, right-click the menu bar icon and open Split Preferences → Startup &amp; Exclusions.
 
-Open System Settings → Privacy & Security → Accessibility. HoverPai uses this permission to identify, move and resize windows. After granting access, click **试排两个窗口** on the **快速上手** page to test the split and restore two temporary practice windows.
+**A blue dot** on the menu bar icon signals an update. Click the icon and select the version number to open GitHub Releases. HoverPai checks once a day while running by default. You can turn it off or check manually. You decide when to download and install. [See update options](GUIDE.en.md#updates).
 
-If an upgrade leaves the app waiting for permission, quit and reopen it. If the problem persists, remove only the previous entry for TileFlow or HoverPai from Accessibility and add the installed app again.
+<details>
+<summary>Find Open at Login and Check for Updates in the Mac app</summary>
 
-## Activation and privacy
+<img src="assets/login.png" width="100%" alt="Open at Login appears just below the Accessibility prompt in Quick Start.">
+<p align="center"><img src="assets/updates.png" width="374" alt="The bottom of the menu bar panel has a manual update button and a switch for automatic checks."></p>
 
-Already have a license? Right-click the HoverPai menu bar icon, select **管理许可证**, paste your full code or import the text file with **从文件导入…**, then click **激活此 Mac**. Keep the original file for reinstalls. Public sales are not open yet.
+</details>
 
-Window management and license checks work offline. Workspaces save application IDs, relative positions, display fingerprints and salted hashes of window titles or document references locally. They do not store screenshots, raw titles or document paths. Please remove personal details, license codes and private screenshots before posting an issue.
+## Get started
 
-This repository hosts documentation, release downloads and feedback. Get the DMG from Releases. The automatically generated source archives contain the public documentation and images.
+1. Download `HoverPai-1.5.2.dmg` from [Releases](https://github.com/WayneZhon/HoverPai/releases/tag/v1.5.2-preview.1). Drag HoverPai into Applications and open it there. GitHub’s source archives contain the public docs and demo assets.
+2. Start the 30-day trial or import an existing license. Enable Accessibility access and run the two-window practice in Quick Start. The [English guide](GUIDE.en.md) includes the Chinese labels you’ll see on screen.
+3. Focus ChatGPT, hover over its title bar and choose Right Half. Pick a browser window for the left. Press <kbd>Esc</kbd> to leave the other side alone.
+
+**Upgrading from HoverPai or TileFlow?** Quit the older version first. If you use TileFlow, turn off its login item before quitting. Your license, trial dates, shortcuts and workspaces carry over. If windows stop moving after an upgrade, [check Accessibility access](GUIDE.en.md#access).
+
+No account or automatic charges. You can [activate an existing license](GUIDE.en.md#license). Public sales are not open yet. Tiling and license verification run locally. Update checks contact GitHub. [Privacy](GUIDE.en.md#privacy) · [Report an issue](https://github.com/WayneZhon/HoverPai/issues/new?template=bug_report.md)
