@@ -1,115 +1,144 @@
-# HoverPai 1.5.2 Preview for Mac
+# HoverPai Lab 1.6.3 for Mac
 
-[Home](README.en.md) · [中文指南](GUIDE.md) · [Try the interactive demo](https://www.hovpai.com/en#features) · [Download and verify](https://github.com/WayneZhon/HoverPai/releases/tag/v1.5.2-preview.1)
+[Overview](README.en.md) · [中文指南](GUIDE.md) · [Try it online](https://www.hovpai.com/en#demo) · [Original 1.5.2 guide](https://github.com/WayneZhon/HoverPai/blob/v1.5.2-preview.1/GUIDE.en.md)
 
-[Install or upgrade](#install) · [Split two windows](#pair) · [Layouts](#layouts) · [Open at login](#login) · [Update alerts](#updates) · [Troubleshooting](#access) · [License](#license) · [Privacy](#privacy)
-
-> [!IMPORTANT]
-> This preview requires **Apple silicon and macOS 14 or later**. Intel Macs are unsupported. The app uses an ad hoc signature and has not been signed with Developer ID or notarized by Apple. If macOS blocks it, keep your security settings in place and wait for a signed, notarized build.
-
-The app interface is in Simplified Chinese. This guide includes the labels you’ll see on screen.
+[Install](#install) · [Pair](#pair) · [Layouts](#layouts) · [Open at login](#login) · [Updates](#updates) · [Troubleshoot](#access) · [License](#license) · [Privacy](#privacy)
 
 <a id="install"></a>
 
 ## Install or upgrade
 
-Download **HoverPai-1.5.2.dmg** under **Assets** on the [release page](https://github.com/WayneZhon/HoverPai/releases/tag/v1.5.2-preview.1). The Source code archives contain only public documentation and images. To verify the download, type `shasum -a 256` followed by a space in Terminal. Drag the DMG into Terminal, press Return and compare the result with `SHA256SUMS.txt` from the same release.
+You’ll need **Apple silicon and macOS 14 or later**. The Mac app uses Simplified Chinese. This guide keeps the Chinese labels next to the English instructions so you can find each control.
 
-**Already using HoverPai or TileFlow?** Quit the previous version first. If you still use TileFlow, disable its login item before quitting. Your license, trial dates, shortcuts and workspaces carry over. Run only HoverPai after installing. Check [Open at login](#login) and [Accessibility access](#access).
+> [!IMPORTANT]
+> Lab is a separate preview. It uses an ad hoc signature and lacks Developer ID signing and Apple notarization. If macOS blocks it, keep your security settings intact. Stay with your working version or [try the demo](https://www.hovpai.com/en#demo).
 
-1. Open the DMG and drag HoverPai to Applications. Replace the existing copy if prompted, then launch HoverPai from Applications.
-2. In **快速上手** (Quick Start), click **开始 30 天试用** to begin the trial, or [activate an existing license](#license). Skip this if your trial or license is already active.
-3. Click **打开系统设置** (Open System Settings), then go to Privacy & Security → Accessibility. This permission lets HoverPai read window information, move windows and resize them. Enable HoverPai if you agree to grant access.
-4. Return to Quick Start and click **试排两个窗口** (Try two windows). HoverPai splits, restores and closes two practice windows. **已验证分屏和还原** confirms that both operations worked.
+1. Download `HoverPai-Lab-1.6.3-preview.1-arm64.dmg` under Assets on the [release page](https://github.com/WayneZhon/HoverPai/releases/tag/v1.6.3-preview.1). GitHub’s Source code archives contain only the public guides and artwork.
+2. Quit any other version. Keep your old installer or back up your current app. Drag **HoverPai Lab** into Applications and launch it from there.
+3. Quick Start (快速上手) opens on first launch. To return, right-click the HoverPai menu bar icon and select 快速上手. A normal click opens the tiling panel.
 
-<img src="assets/start.png" width="100%" alt="The Quick Start page with the button to begin a 30-day trial.">
+<details>
+<summary>Verify the file, switch from the original app or roll back</summary>
 
-**Find the two-pane icon in the menu bar.** Click it to open the layout panel or right-click for preferences. Closing the settings window leaves HoverPai running. To quit, click the power icon at the lower right of the panel.
+Save the DMG and its matching `.dmg.sha256` file in the same folder. From that folder in Terminal, run the command below. Keep the original names and look for `OK`.
+
+```sh
+shasum -a 256 -c HoverPai-Lab-1.6.3-preview.1-arm64.dmg.sha256
+```
+
+- **Earlier 1.6.x Lab** retains local preferences, favorites and trial progress. An ad hoc signature can change between builds. Recheck [Accessibility](#access) after upgrading.
+- **Original HoverPai 1.5.2** keeps its own app and data. Run only one edition at a time and choose just one to start at login.
+- **To go back**, quit Lab. Open the original app, or restore the earlier Lab from your backup and recheck its permissions. Keep your preferences and license data.
+
+</details>
 
 <a id="pair"></a>
 
-## Put ChatGPT on the right and Safari on the left
+## Put research on the left and ChatGPT on the right
 
-Open both windows on the same desktop and exit macOS full-screen mode.
+### Try the sample desktop
 
-**1. Click the ChatGPT window.** Pause anywhere on its title bar for about 180 ms. Click the middle button, **右半屏** (Right Half). You can also go to **快速上手 → 选择应用**, select ChatGPT, then click **右半屏**. This moves the actual window.
+Choose **快速上手 → 互动体验** (Quick Start → Practice). Click 看演示 (Play tour) or drag the Safari title bar above the Iceland photo. Click 放大体验 (Expand) to continue with more room. This offline exercise works before you start your trial or grant access.
 
-<img src="assets/right-half.png" width="260" alt="Right Half is the middle quick bar button.">
+<a href="https://www.hovpai.com/en#demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab-quickstart-dark.webp"><img src="assets/lab-quickstart.webp" width="100%" alt="Quick Start with sample windows, a trial button and a separate login option."></picture></a>
 
-**2. Choose a Safari window.** In **选择左侧窗口** (Choose a window for the left), select the page you want. Press <kbd>Esc</kbd> or click × to leave the other side alone. The picker may stay closed if the other side is already arranged, there are no candidates or pairing suggestions are off. In that case, select Safari and click **左半屏** (Left Half).
+Drag left → preview → release → pick ChatGPT → resize → go to a meeting (去开会) → click Pair (搭档) at the top right to come back. The meeting and draft are simulated. Restarting the exercise clears the sample draft.
 
-<img src="assets/choose-left.png" width="326" alt="The picker lists individual Safari windows by title.">
+### Try your own windows
 
-**3. Resize or undo.** The default split is 50/50. Drag the shared edge to resize both windows together. If a window has a minimum width, HoverPai may suggest another ratio. Select **存为搭档** (Save Pair) to reuse the pair or **还原** (Restore) to undo the split.
+1. Open two resizable windows on the same desktop. In Quick Start, choose 开始 30 天试用 (Start 30-day trial) or [import a license](#license).
+2. Click 打开系统设置 (Open System Settings). Under **Privacy & Security → Accessibility**, enable **HoverPai Lab**. This lets it identify and move other apps’ windows. Only grant access to apps you trust.
+3. Return to Quick Start and click 自动试排 (Test automatically). 已验证分屏和还原 means Lab successfully tiled and restored the temporary windows. To try dragging for yourself, choose 亲手拖一拖. Its three practice windows close after about three minutes.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab-ready-dark.webp"><img src="assets/lab-ready.webp" width="720" alt="Quick Start after Accessibility approval with manual and automatic practice buttons."></picture>
+
+4. Drag Safari by its title bar to the left edge. Wait for the preview and release. Alternatively, hover over the ChatGPT title bar and click 右半屏 (Right half).
+5. Pick the exact window you want on the other side. Check the titles if several belong to the same app. Press <kbd>Esc</kbd> to dismiss the suggestions and keep one window in place. If you see no suggestions, check 分屏偏好 → 智能配对 (Preferences → Smart pairing) and make sure a suitable window is available.
+6. Watch for the wink when the pair lands. Move the pointer to the middle of the seam and drag the handle. Minimum window sizes vary. Try stacking windows vertically if the pair won’t fit.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab-paired-dark.webp"><img src="assets/lab-paired.webp" width="450" alt="After pairing, choose 收藏搭档 to save the pair or 还原 to restore the original positions."></picture>
+
+### Recall, save and undo
+
+| To do this | Use this control |
+| --- | --- |
+| Return after a meeting | Click 搭档 (Pair) in the menu bar. Lab remembers the latest pair for the current session. |
+| Always return at 60/40 | Resize, then choose 收藏搭档 (Save pair). Temporary changes leave the saved ratio intact. Right-click 搭档 to update it explicitly. |
+| Undo a resize | Press Esc while dragging. After releasing, double-click the handle or right-click 搭档 and choose 撤销比例调整 (Undo resize). |
+| Restore the original positions | Choose 还原 (Restore) after pairing or right-click 搭档 and choose 整组还原 (Restore group) when available. |
+| Save more windows | Use 工作区 (Workspaces). Reopen the required windows and switch to the right desktop before restoring. Check any ambiguous titles. |
+
+Windows stay put after your Mac wakes or a display reconnects until you ask for your pair. Reopen closed documents and browser tabs yourself before recalling the layout.
 
 <a id="layouts"></a>
 
-## Customize the quick bar and layouts
+## Quick bar, three windows and shortcuts
 
-- **Hover anywhere.** In **分屏偏好 → 快捷浮条 → 触发位置** (Preferences → Quick Bar → Trigger area), select **整个窗口** (Entire Window). The standard delay is 600 ms. Adjust the delay and test it in the dashed area. Hold <kbd>Control</kbd> to hide the bar temporarily.
-- **Choose a preferred side.** Under **智能配对 → 单独指定方向** (Smart Pairing → Set per app), pick a side for an app. Your manual choices take priority. For new windows, arrange a window first, then select it in **默认位置** (Default Position) and click **记住位置** (Remember Position). Support varies by app.
-- **Arrange two to five windows.** Click the menu bar icon and select **组合** (Group). Choose the window count, order and available proportions, then click **应用布局** (Apply Layout). Move browser tabs into separate windows first.
-- **Reuse a workspace.** Choose **工作区 → 保存当前布局…** (Workspaces → Save Current Layout), select windows and name the layout. Next time, open those windows and click the workspace name. When your Mac wakes or a display reconnects, **恢复布局** (Restore Layout) may appear if the windows and displays match and the arrangement has shifted significantly. Disable these reminders under **分屏偏好 → 布局与拖动** (Layout & Dragging).
+[<picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab-quickbar-dark.webp"><img width="340" src="assets/lab-quickbar.webp" alt="Quick bar controls, from left to right, are Left half, Right half, Restore and the layout grid."></picture>](https://www.hovpai.com/en#demo-hover)
 
-### Default shortcuts
+**Quick bar.** Pause anywhere along the title bar for about 0.18 seconds. Under 分屏偏好 → 快捷浮条 (Preferences → Quick bar), choose 整个窗口 (Whole window) or 仅中间 (Center only) if you prefer. The standard whole-window delay is 0.6 seconds. Hover over the grid icon for more targets.
 
-Hold <kbd>Control</kbd> + <kbd>Option</kbd> + <kbd>Shift</kbd> and press a key below. In **快捷键** (Shortcuts), you can change a shortcut or assign one to a saved workspace.
+**One half, two quarters.** Drag a title bar into a cell in the strip at the top of the screen. Check the preview, then release. Each drop moves one window. Fill the left half and stack two windows on the right, in any order. To see the reverse layout, [try Swap sides in the browser](https://www.hovpai.com/en#demo-three).
 
-| Keys | Actions |
+[![The top strip highlights the upper-right cell and previews the corresponding quarter of the desktop.](assets/lab-target.webp)](https://www.hovpai.com/en#demo-three)
+
+**Accidental snaps.** In 分屏偏好 → 布局与拖动 (Preferences → Layout and dragging), choose direct snapping, hold Option to snap, or turn snapping off. Hold <kbd>Control</kbd> as you drag to move freely. Adjust the strip, gap and linked resizing separately. To turn the wink off, open 智能配对 (Smart pairing).
+
+| Hold <kbd>⌃ Control</kbd> + <kbd>⌥ Option</kbd> + <kbd>⇧ Shift</kbd> | Default action |
 | --- | --- |
-| ← / → / ↑ / ↓ | Left / right / top / bottom half |
-| U / I / J / K | Top left / top right / bottom left / bottom right |
-| D / F / G or E / R / T | One third or two thirds |
-| Return / Space / C / Delete | Maximize / focus / center / restore |
-| [ / ] | Previous / next display |
+| ←　→　↑　↓ | Left, right, top, bottom half |
+| U　I　J　K | Top left, top right, bottom left, bottom right |
+| D　F　G | Left, middle, right third |
+| E　R　T | Left, middle, right two thirds |
+| Return　C　Delete | Maximize, center, restore |
+| [　] | Previous, next display |
+
+Change or disable presets under 快捷键 (Shortcuts). If you’ve changed the preset, follow the shortcuts displayed in the app.
 
 <a id="login"></a>
 
-## Open at login (optional)
+## Open at login
 
-Enable **登录时启动 HoverPai** (Open HoverPai at Login) in **快速上手** (Quick Start). You can also right-click the menu bar icon and open **分屏偏好 → 启动与忽略** (Startup & Exclusions). Both switches control the same login item. You can leave it off and launch HoverPai yourself.
+Choose **允许启动** (Allow startup) in Quick Start to request a login item. Choose **暂不开启** (Skip for now) to keep launching manually. After your choice, look for the switch here or under **分屏偏好 → 启动与忽略** (Preferences → Startup and exclusions).
 
-If you see **需在系统设置中允许** (Approval needed), click **查看登录项** (View Login Items) and allow HoverPai in System Settings. The switch refreshes when you return. If registration fails, reopen HoverPai from Applications and try again.
+If you see **前往允许** (Go to settings), macOS is waiting for approval. Open Login Items and check HoverPai Lab. You can also choose 取消申请 (Cancel request). At login, Lab stays in the menu bar. The login item and Accessibility are independent.
 
-<img src="assets/login.png" width="100%" alt="The optional Open HoverPai at Login switch below the Accessibility prompt in Quick Start.">
+<img src="assets/lab-startup.webp" width="700" alt="Quick Start in dark mode. Accessibility is on while login approval is pending.">
 
 <a id="updates"></a>
 
-## Check for updates
+## Find new releases
 
-Click the menu bar icon and select **检查更新…** (Check for Updates) at the bottom of the panel. A blue dot on the menu bar icon indicates an available update. Click the version marked **新版** (New Version) to open [GitHub Releases](https://github.com/WayneZhon/HoverPai/releases). Follow the [upgrade steps](#install) to download and install the new version yourself. HoverPai never downloads or installs it automatically.
+Open the menu bar panel and choose **检查更新…** (Check for updates) at the bottom. A fresh Lab install leaves 自动检查 (Automatic checks) off. If you opt in, Lab checks about once a day while running and shows a blue dot when it finds an update. Click the version link for release details, including previews. You choose when to download and install.
 
-<img src="assets/updates.png" width="374" alt="The bottom row shows Check for Updates, the version link and the automatic check switch.">
-
-- **自动检查** (Automatic Checks) is on by default. HoverPai checks on first launch and roughly every 24 hours after the last check while running, including preview releases. Turn the switch off to stop future automatic checks. Manual checks still work, and an earlier update alert may remain visible.
-- **If a check fails**, make sure you’re online. If GitHub limits API access, HoverPai tries the repository’s public Atom feed. If that also fails, try later or visit GitHub Releases directly.
-- **Still on 1.5.1?** That version has no in-app update alerts. Download this release directly or sign in to the [GitHub project](https://github.com/WayneZhon/HoverPai), choose **Watch → Custom → Releases** and save. Delivery depends on your [GitHub notification settings](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications).
+You can also choose **Watch → Custom → Releases** on [GitHub](https://github.com/WayneZhon/HoverPai). Check whether a release is for Lab or the original app before installing it.
 
 <a id="access"></a>
 
-## Troubleshoot window control
+## Troubleshooting
 
-- **Accessibility is on but the app is still waiting.** Quit HoverPai and reopen it from Applications. If needed, remove only the old TileFlow or HoverPai entry in Accessibility, click + to add `/Applications/HoverPai.app`, grant access and repeat the practice test.
-- **The quick bar is missing.** Focus a resizable standard window. Check the switch and trigger area under **分屏偏好 → 快捷浮条**. The bar skips full-screen windows, floating dialogs, excluded apps and windows with less than 280 × 135 points visible.
-- **A shortcut or edge snap fails.** Change conflicting bindings under **快捷键**. When Magnet is running, HoverPai pauses edge snapping and the Classic shortcut preset by default. Change this behavior in **启动与忽略**.
-- **A workspace cannot find a window.** Restoring a workspace won’t launch apps, open files or switch desktops. Make the windows visible on this desktop. If two windows are indistinguishable, give them distinct titles and save again.
+| Symptom | What to check |
+| --- | --- |
+| The system switch is on but Lab is waiting for access | Quit and reopen HoverPai Lab from Applications. Click 辅助功能已经开启，仍然无法分屏？ in Quick Start. If an upgrade left a stale entry, remove only that Lab entry in Accessibility and add `/Applications/HoverPai Lab.app` again. Retry 自动试排. |
+| The quick bar works but dragging shows no preview | Check the drag mode, Option requirement, layout strip and exclusions. If Magnet is running, Lab pauses edge snapping and classic preset shortcuts by default. Let just one tool handle edge snapping. |
+| No quick bar | Try a normal, resizable foreground window. Pause over blank space on its title bar. Check the quick bar toggle and app exclusions. Full-screen windows, dialogs and special panels may be ineligible. |
+| A window misses the preview | Try the temporary windows first, then a normal window in the affected app. Note the app version, desktop, display orientation and gap. Some apps require a wider layout. |
+| Update check failed | Check that you can reach GitHub, try again later or open [Releases](https://github.com/WayneZhon/HoverPai/releases). |
 
 <a id="license"></a>
 
 ## Trial and activation
 
-The trial runs for 30 days from the time you start it. No account is required and there is no automatic charge. To activate a license, right-click the menu bar icon and choose **管理许可证** (Manage License) in the sidebar. Paste your full code or use **从文件导入…** (Import from File) to select your `.txt` file. Click **激活此 Mac** (Activate This Mac).
+The 30-day trial starts when you choose it. You don’t need an account and won’t be charged when it ends. **Sales haven’t opened.** Avoid paying third parties.
 
-<img src="assets/license.png" width="100%" alt="Manage License with a code field, Import from File and Activate This Mac.">
-
-Keep the original file for reinstalls or a new Mac. Deactivation removes only the local license and does not reset the trial. Annual licenses run for 365 days from issue. Perpetual licenses do not expire. Public sales have not opened.
+If you already have a license, open 管理许可证 (Manage license). Paste the full code or choose 从文件导入… (Import from file), then 激活此 Mac (Activate this Mac). Keep the original license file. Deactivating removes the local license and leaves trial progress intact.
 
 <a id="privacy"></a>
 
-## Local data and network access
+## What stays local
 
-Window management and license checks work offline. The pairing picker shows window titles so you can distinguish windows. Workspaces store app IDs, relative positions, display fingerprints and salted hashes of titles or document references locally. They do not store raw titles, document paths or screenshots. Preferences, trial dates and activation status also stay on your Mac.
+- Practice uses sample content. Browser favorites belong to the current demo page and stay separate from the Mac app.
+- Lab uses Accessibility to identify and move real windows. The partner picker shows candidate titles. Workspaces, trial state and licenses stay on the device. Tiling and license verification work offline.
+- Update checks read public releases from GitHub. Choosing 查看购买方式 (View purchase options) checks the official site for an offer. Keep codes, receipts and private screenshots out of public reports.
 
-Update checks read public release information from GitHub. HoverPai saves the last check time and any newer release tag locally. It does not send window contents, license details, device identifiers or usage history with the request.
-
-[Home](README.en.md) · [中文指南](GUIDE.md) · [Report a problem](https://github.com/WayneZhon/HoverPai/issues/new?template=bug_report.md). Issues are public. Remove personal details and keep codes, order information and license files private.
+[Report an issue](https://github.com/WayneZhon/HoverPai/issues/new?template=bug_report.md) · [Overview](README.en.md) · [中文指南](GUIDE.md)

@@ -1,6 +1,6 @@
 ---
 name: "反馈使用问题 / Report a problem"
-about: "安装、登录启动、更新提醒、授权或分屏问题 / Installation, startup, updates, permissions or window layouts"
+about: "网页体验、安装、登录启动、授权或分屏 / Browser demo, setup, login, permissions or tiling"
 title: ""
 ---
 
@@ -12,8 +12,9 @@ title: ""
 
 ## 使用环境 / Setup
 
-- HoverPai 版本及升级前版本（如有） / Current and previous versions
-- macOS 版本及芯片 / macOS version and chip
+- 入口（官网练习、应用内示例、真实窗口） / Browser demo, in-app practice or real windows
+- 版本（Lab、原版、升级前版本） / Lab or original, current and previous versions
+- 系统、芯片和浏览器（若使用官网） / OS, chip and browser if using the website
 - 涉及的应用、全屏状态与显示器布局（如适用） / Affected apps, full-screen mode and display arrangement if relevant
 
 ## 如何重现 / Steps to reproduce
@@ -24,6 +25,10 @@ title: ""
 ## 预期结果 / Expected result
 
 ## 实际表现 / Actual result
+
+拖动时是否出现预览？松手后窗口在哪一侧？若是三窗，请写明摆放顺序。仅需描述现象，截图可选。
+
+Did a preview appear? Where did the window land? For three windows, include the order of the drops. Screenshots are optional.
 
 请提供相关提示原文。授权问题请注明「快速上手」的状态。登录启动问题请注明系统登录项的开关状态。更新问题请区分手动检查与自动提醒。
 
