@@ -17,6 +17,8 @@ title: ""
 - 系统、芯片和浏览器（若使用官网） / OS, chip and browser if using the website
 - 涉及的应用、全屏状态与显示器布局（如适用） / Affected apps, full-screen mode and display arrangement if relevant
 
+- 同格切换问题请补充窗口数、是否来自同一应用、哪一侧变化。可用 A、B 代替标题。 / For stacked windows, include the count, whether they share an app and which side changed. Use A and B in place of private titles.
+
 ## 如何重现 / Steps to reproduce
 
 1.

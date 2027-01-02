@@ -1,8 +1,8 @@
-# HoverPai Lab 1.6.3 for Mac
+# HoverPai Lab 1.7.0 for Mac
 
 [Overview](README.en.md) · [中文指南](GUIDE.md) · [Try it online](https://www.hovpai.com/en#demo) · [Original 1.5.2 guide](https://github.com/WayneZhon/HoverPai/blob/v1.5.2-preview.1/GUIDE.en.md)
 
-[Install](#install) · [Pair](#pair) · [Layouts](#layouts) · [Open at login](#login) · [Updates](#updates) · [Troubleshoot](#access) · [License](#license) · [Privacy](#privacy)
+[Install](#install) · [Pair](#pair) · [Switch in place](#switch) · [Layouts](#layouts) · [Open at login](#login) · [Updates](#updates) · [Troubleshoot](#access) · [License](#license) · [Privacy](#privacy)
 
 <a id="install"></a>
 
@@ -13,7 +13,7 @@ You’ll need **Apple silicon and macOS 14 or later**. The Mac app uses Simplifi
 > [!IMPORTANT]
 > Lab is a separate preview. It uses an ad hoc signature and lacks Developer ID signing and Apple notarization. If macOS blocks it, keep your security settings intact. Stay with your working version or [try the demo](https://www.hovpai.com/en#demo).
 
-1. Download `HoverPai-Lab-1.6.3-preview.1-arm64.dmg` under Assets on the [release page](https://github.com/WayneZhon/HoverPai/releases/tag/v1.6.3-preview.1). GitHub’s Source code archives contain only the public guides and artwork.
+1. Download `HoverPai-Lab-1.7.0-preview.1-arm64.dmg` under Assets on the [release page](https://github.com/WayneZhon/HoverPai/releases/tag/v1.7.0-preview.1). GitHub’s Source code archives contain only the public guides and artwork.
 2. Quit any other version. Keep your old installer or back up your current app. Drag **HoverPai Lab** into Applications and launch it from there.
 3. Quick Start (快速上手) opens on first launch. To return, right-click the HoverPai menu bar icon and select 快速上手. A normal click opens the tiling panel.
 
@@ -23,7 +23,7 @@ You’ll need **Apple silicon and macOS 14 or later**. The Mac app uses Simplifi
 Save the DMG and its matching `.dmg.sha256` file in the same folder. From that folder in Terminal, run the command below. Keep the original names and look for `OK`.
 
 ```sh
-shasum -a 256 -c HoverPai-Lab-1.6.3-preview.1-arm64.dmg.sha256
+shasum -a 256 -c HoverPai-Lab-1.7.0-preview.1-arm64.dmg.sha256
 ```
 
 - **Earlier 1.6.x Lab** retains local preferences, favorites and trial progress. An ad hoc signature can change between builds. Recheck [Accessibility](#access) after upgrading.
@@ -69,6 +69,25 @@ Drag left → preview → release → pick ChatGPT → resize → go to a meetin
 | Save more windows | Use 工作区 (Workspaces). Reopen the required windows and switch to the right desktop before restoring. Check any ambiguous titles. |
 
 Windows stay put after your Mac wakes or a display reconnects until you ask for your pair. Reopen closed documents and browser tabs yourself before recalling the layout.
+
+<a id="switch"></a>
+
+## Switch windows in the same tile
+
+[Try it in your browser](https://www.hovpai.com/stack-en) · [Watch the tour or jump to 00:52](https://www.hovpai.com/en#tour)
+
+1. Place two regular, resizable windows into the same left half, one at a time. Keep your draft on the right.
+2. Hover on the front window’s title bar. On the Mac, look just below the quick bar for a second row. The browser demo places the count directly in the example title bar.
+3. With two windows, choose 切到 (Switch to). With three or more, hover over the count to look and click a title to switch. To use the keyboard, click the count first, then use ↑ or ↓ and Return. Esc cancels.
+4. Search by app or title from seven identified windows. Click the draft to type again. Hover over the left window and choose 切回 (Back) to return to the previous window if it is still there.
+
+<p align="center"><img width="36%" src="assets/stack-mac.png" alt="Mac quick bar, window count and four sample titles">　<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-settings-dark.webp"><img width="57%" src="assets/stack-settings.webp" alt="Quick bar and switch-in-place preferences"></picture></p>
+
+**No extra row?** One window adds nothing. Check both 显示快捷分屏条 and 同格切换 under 分屏偏好 → 快捷浮条. Holding Control temporarily hides the bar. Your existing title bar, whole window or center trigger still applies.
+
+**Can’t select a window?** All four edges must align on the same display and desktop. Partial overlaps, hidden, minimized, full-screen, excluded and other-desktop windows do not qualify. Ambiguous titles, a closed window, a pin or another window at risk of being covered may require a manual choice. Switching does not edit the layout, saved ratios or tiling undo history.
+
+**Privacy**　Window identities, frames, app names and titles are processed locally. Titles can contain filenames. This feature does not capture the screen, read chat bodies or write switch history to disk. Hide sensitive titles before sharing images.
 
 <a id="layouts"></a>
 

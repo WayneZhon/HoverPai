@@ -1,8 +1,8 @@
-# HoverPai Lab 1.6.3 使用指南
+# HoverPai Lab 1.7.0 使用指南
 
 [回到首页](README.md) · [English](GUIDE.en.md) · [先在网页上试](https://www.hovpai.com/#demo) · [原版 1.5.2 指南](https://github.com/WayneZhon/HoverPai/blob/v1.5.2-preview.1/GUIDE.md)
 
-[安装](#install) · [首次配对](#pair) · [浮条与快捷键](#layouts) · [登录启动](#login) · [更新](#updates) · [排查问题](#access) · [许可](#license) · [隐私](#privacy)
+[安装](#install) · [首次配对](#pair) · [同格切换](#switch) · [浮条与快捷键](#layouts) · [登录启动](#login) · [更新](#updates) · [排查问题](#access) · [许可](#license) · [隐私](#privacy)
 
 <a id="install"></a>
 
@@ -13,7 +13,7 @@
 > [!IMPORTANT]
 > Lab 是独立的预览版，使用临时签名，尚无 Developer ID 签名和 Apple 公证。若 macOS 阻止打开，请保留系统安全设置，继续使用可用版本或[网页练习](https://www.hovpai.com/#demo)。
 
-1. 在[版本页面](https://github.com/WayneZhon/HoverPai/releases/tag/v1.6.3-preview.1)的 Assets 下载 `HoverPai-Lab-1.6.3-preview.1-arm64.dmg`。GitHub 自动生成的 Source code 压缩包只含公开文档和素材。
+1. 在[版本页面](https://github.com/WayneZhon/HoverPai/releases/tag/v1.7.0-preview.1)的 Assets 下载 `HoverPai-Lab-1.7.0-preview.1-arm64.dmg`。GitHub 自动生成的 Source code 压缩包只含公开文档和素材。
 2. 退出其他版本。保留原来的安装包或备份应用，再把 **HoverPai Lab** 拖到「应用程序」。从那里打开，别在磁盘映像里运行。
 3. 首次启动进入「快速上手」。以后可右键点击 Mac 菜单栏的 HoverPai 图标，再选「快速上手」。左键打开分屏面板。
 
@@ -23,7 +23,7 @@
 把 DMG 和同一版本的 `.dmg.sha256` 文件放在同一目录。打开终端，进入这个目录，运行下面的命令。未修改文件名时应看到 `OK`。
 
 ```sh
-shasum -a 256 -c HoverPai-Lab-1.6.3-preview.1-arm64.dmg.sha256
+shasum -a 256 -c HoverPai-Lab-1.7.0-preview.1-arm64.dmg.sha256
 ```
 
 - **已有 1.6.x Lab**　偏好、收藏和试用进度沿用 Lab 的本地数据。临时签名发生变化，升级后请复核[辅助功能](#access)。
@@ -69,6 +69,25 @@ shasum -a 256 -c HoverPai-Lab-1.6.3-preview.1-arm64.dmg.sha256
 | 保存更多窗口 | 在「工作区」里保存布局。恢复前先打开所需窗口，切到相应桌面。同名窗口无法区分时先确认目标。 |
 
 睡眠唤醒、外接屏重连后，由你主动点击恢复。HoverPai 不会代你重新打开关闭的文件，也不会找回已关闭的浏览器标签。
+
+<a id="switch"></a>
+
+## 同格切换 · 只换被挡住的这一侧
+
+[先在网页试试](https://www.hovpai.com/stack) · [看全片，或跳到 00:52](https://www.hovpai.com/#tour)
+
+1. 把文章和预算表分别排到同一个左半屏，右边放草稿。先用两个能调宽度的普通窗口尝试。
+2. 悬停在左边最上面那扇窗的标题栏。在 Mac 上，窗数会出现在快捷浮条下方。网页练习直接把窗数放在示例标题栏。
+3. 两扇窗时点「切到」。三扇起，把指针移到窗数上看列表，点击具体标题才切换。想用键盘，先点窗数，再按 ↑ 或 ↓，用回车选择。Esc 取消。
+4. 能识别七扇或更多窗口时，可以输入应用名或窗口标题搜索。切换后，点回右边的草稿再继续打字。回到左边的浮条，可点「切回」找回上一扇仍在原位的窗口。
+
+<p align="center"><img width="36%" src="assets/stack-mac.png" alt="Mac 原生浮条，窗数和四个示例标题">　<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-settings-dark.webp"><img width="57%" src="assets/stack-settings.webp" alt="分屏偏好，快捷浮条和同格切换"></picture></p>
+
+**什么时候不显示？** 只有一扇时不额外占一行。先检查「分屏偏好 → 快捷浮条」中的「显示快捷分屏条」和「同格切换」。按住 Control 会暂时隐藏浮条。标题栏、整个窗口和仅中间三种触发位置仍以你的设置为准。
+
+**为什么有的窗口不能选？** 需要同一桌面和显示器上的同一格，四条边都要对齐。普通遮挡、隐藏、最小化、全屏、忽略的应用和其他桌面的窗口均不参与。若标题和窗口身份无法区分、窗口刚关闭、同一格有置顶窗或切换可能挡住邻窗，请按提示回到原应用确认。切换本身不修改布局、收藏比例或分屏撤销记录。
+
+**隐私**　列表只在本机处理窗口身份、位置、应用名和标题。标题可能包含文件名。此功能不截屏，不读取聊天正文，切换记录不写入磁盘。分享截图前请遮住真实标题。
 
 <a id="layouts"></a>
 
